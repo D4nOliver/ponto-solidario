@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b52">
+  <meta name="description" content="Encontre instituições e possíveis pontos de doação de alimentos próximos de você.">
+  <title>Ponto Solidário — Encontre onde doar</title>
+  <link rel="icon" href="/assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="module" src="/assets/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Ponto Solidário — início">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span>ponto solidário</span>
+    </a>
+    <a class="header-link" href="#buscar">Encontrar locais <span aria-hidden="true">↓</span></a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="eyebrow"><span></span> Solidariedade perto de você</div>
+      <h1 id="hero-title">Encontre onde <em>doar alimentos.</em></h1>
+      <p class="hero-copy">Descubra instituições, organizações e espaços comunitários que podem receber doações na sua região.</p>
+      <section class="search-panel" id="buscar" aria-labelledby="search-title">
+        <h2 id="search-title">Onde deseja procurar?</h2>
+        <form id="search-form" class="search-form">
+          <label class="visually-hidden" for="location-input">Cidade, bairro ou CEP</label>
+          <input id="location-input" name="location" type="search" minlength="3" maxlength="120" placeholder="Digite uma cidade, bairro ou CEP..." autocomplete="off" required>
+          <button class="button button-primary" id="search-button" type="submit">Buscar locais <span aria-hidden="true">→</span></button>
+        </form>
+        <button class="button button-location" id="location-button" type="button"><span aria-hidden="true">◎</span><span>Usar minha localização atual</span></button>
+        <p class="privacy-hint">A localização só é solicitada quando você clica no botão. Prefira informar bairro, cidade ou CEP — não digite seu endereço residencial completo.</p>
+      </section>
+      <div class="trust-points"><span><b>✓</b> Busca simples</span><span><b>✓</b> Distâncias aproximadas</span></div>
+    </section>
+    <section class="results-section" aria-labelledby="results-title" aria-live="polite">
+      <div class="results-heading"><div><div class="eyebrow"><span></span> Resultados da pesquisa</div><h2 id="results-title">Locais próximos</h2></div><p id="result-count" class="result-count"></p></div>
+      <div id="results-list" class="results-list">
+        <div class="empty-state"><div class="empty-icon" aria-hidden="true">⌖</div><h3>Sua próxima doação começa aqui.</h3><p>Pesquise uma região ou escolha usar sua localização para encontrar instituições próximas.</p></div>
+      </div>
+      <p id="results-disclaimer" class="results-disclaimer" hidden>Estes são locais potenciais, não instituições com recebimento de doações confirmado. A presença de uma ONG, igreja ou centro comunitário no cadastro não significa que esteja recebendo alimentos. Entre em contato antes de se deslocar.</p>
+    </section>
+    <section class="how-section" aria-labelledby="how-title">
+      <div class="eyebrow"><span></span> Todo gesto conta</div><h2 id="how-title">Como ajudar</h2>
+      <div class="how-grid">
+        <article class="how-card"><div class="how-icon" aria-hidden="true">⌕</div><h3>Encontre um local</h3><p>Pesquise pelo bairro, cidade ou localização aproximada.</p></article>
+        <article class="how-card"><div class="how-icon" aria-hidden="true">♡</div><h3>Confirme antes</h3><p>Verifique se a instituição recebe alimentos e quais itens aceita.</p></article>
+        <article class="how-card"><div class="how-icon" aria-hidden="true">✳</div><h3>Faça sua doação</h3><p>Combine a entrega diretamente com a instituição escolhida.</p></article>
+      </div>
+    </section>
+    <section class="privacy-section" aria-labelledby="privacy-title">
+      <div class="privacy-symbol" aria-hidden="true">♧</div><div><h2 id="privacy-title">Sua localização merece cuidado.</h2><p>O site não acompanha seus movimentos nem pede localização ao abrir. Quando você escolhe usar o GPS, o navegador envia a posição ao servidor do Ponto Solidário; antes da consulta externa, ela é arredondada para reduzir a precisão. A busca por texto envia o termo informado ao serviço de geocodificação. Nenhuma coordenada precisa é gravada no cache da aplicação.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="/assets/images/logo.svg" alt="" width="34" height="34"><div><strong>ponto solidário</strong><span>Conectando pessoas. Fortalecendo comunidades.</span></div></div>
+    <p class="attribution">Dados geográficos © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · ODbL</p>
+  </footer>
+</body>
+</html>
